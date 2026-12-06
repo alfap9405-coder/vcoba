@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #F4F5F7;
+    color: #0F172A;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom architectural grid pattern for network canvas */
+.network-grid-bg {
+  background-color: #F4F5F7;
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* 3D perspective card elevation for authentic 3D logos */
+.logo-3d-stage {
+  perspective: 720px;
+}
+
+.logo-3d-emblem {
+  transform: rotateX(8deg) rotateY(-10deg) translateZ(0);
+  transform-style: preserve-3d;
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1), filter 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  filter: drop-shadow(3px 5px 6px rgba(15, 23, 42, 0.18));
+}
+
+.group:hover .logo-3d-emblem,
+.logo-3d-emblem:hover {
+  transform: rotateX(0deg) rotateY(0deg) scale(1.06) translateZ(6px);
+  filter: drop-shadow(4px 8px 12px rgba(234, 88, 12, 0.24));
+}
+
+@keyframes packetPulse {
+  0%, 100% {
+    opacity: 0.85;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-3d-emblem {
+    transition: none;
+    transform: none;
+  }
+}

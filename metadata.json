@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix MikroPasar — Simulasi Jaringan Trading Bilateral \u0026 Multilateral",
+  "description": "Platform edukasi finansial interaktif dan simulasi topologi jaringan trading dari trader ritel, 20 pelaku pasar institusi, alur bilateral broker-LP, data center co-location global, hingga CLOB \u0026 Matching Engine multilateral.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
